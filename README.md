@@ -1,7 +1,7 @@
 Sthefano Ospina
 Self-taught builder and entrepreneur from Chía, Colombia.
 
-I work in sales at a SaaS company, and in my free time over the last three months I have been building tools for small service businesses in Latin America — aesthetic clinics, medical offices, beauty centers, and real estate firms — so they can get online and automate customer service and bookings.
+I work in sales at a SaaS company, and in my free time over the last three months I have been building tools for small service businesses in Colombia — aesthetic clinics, medical offices, beauty centers, and real estate firms — so they can get online and automate customer service and bookings.
 
 I build with Grok Build (the AI coding agent, formerly Cursor) and run my work with several Grok Bot agents: an AI chief of staff, a co-CTO who advises on development, and a business strategist.
 
