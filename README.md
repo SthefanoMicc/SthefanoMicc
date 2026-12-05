@@ -8,7 +8,7 @@ I build with Grok Build (the AI coding agent, formerly Cursor) and run my work w
 My venture is Ponlo en Digital.
 
 What I'm building
-ponloendigital.com
+ponloendigital.com/en
 Bilingual website (Spanish / English) for Ponlo en Digital. Built with Next.js, TypeScript, Tailwind CSS v4, HeroUI v3 and Motion. Linted with ESLint, formatted with Prettier, and covered by a Playwright end-to-end suite (267 tests passing). CI checks run before anything is merged to main. Deployed on Vercel, with Google Analytics 4 behind cookie consent.
 
 DigitHub
@@ -30,6 +30,5 @@ Tech: Next.js · React · TypeScript · Tailwind · HeroUI · Supabase · Vercel
 
 Links
 Website: ponloendigital.com
-X: @sth_miccelle
 En español
 Soy Sthefano Ospina, un constructor autodidacta de Chía, Colombia. Trabajo en ventas en una empresa de SaaS y, en mis tiempos libres de los últimos tres meses, armé estos proyectos con Grok Build (antes Cursor) y varios agentes de Grok Bot. Con Ponlo en Digital ayudo a negocios de servicios con citas en Latinoamérica a tener presencia en internet y a automatizar la atención y la agenda. Si quieres ver mi trabajo, empieza por ponloendigital.com.
